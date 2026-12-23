@@ -231,6 +231,18 @@ The human table is printed to stdout; the live status line and banner go to stde
 
 ---
 
+## Architecture diagrams
+
+Six diagrams showing how `squall` is put together — each one is 1600×1000, click an image to open it full size.
+
+| | |
+|---|---|
+| [![Architecture](docs/diagrams/01-architecture.png)](docs/diagrams/01-architecture.png) **1 · Architecture** — CLI → engine → vectors → wire → target or built-in lab | [![Life of one run](docs/diagrams/02-run-lifecycle.png)](docs/diagrams/02-run-lifecycle.png) **2 · Life of one run** — parse → validate → authorize → arm → flood → report |
+| [![Vector atlas](docs/diagrams/03-vector-atlas.png)](docs/diagrams/03-vector-atlas.png) **3 · Vector atlas** — what each vector opens, sends, counts and needs | [![Inside HTTP/2 Rapid Reset](docs/diagrams/04-rapid-reset.png)](docs/diagrams/04-rapid-reset.png) **4 · Inside HTTP/2 Rapid Reset** — the raw frame sequence behind `--rapid-reset` |
+| [![Inside HTTP/3 with 0-RTT](docs/diagrams/05-http3-zerortt.png)](docs/diagrams/05-http3-zerortt.png) **5 · Inside HTTP/3 with 0-RTT** — cold start, session ticket, resumed first flight | [![squall lab](docs/diagrams/06-lab-target.png)](docs/diagrams/06-lab-target.png) **6 · squall lab** — listeners, counters and the loopback benchmark |
+
+---
+
 ## How it works
 
 - **HTTP/3 + 0-RTT** — `github.com/quic-go/quic-go/http3`. With `--zero-rtt` (default) the vector
