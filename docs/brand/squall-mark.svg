@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><g transform="translate(0 0) scale(1.000000)"><defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="mglow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mgust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="mstreakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="mstreakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="mclip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#mclip)"><rect x="32" y="32" width="960" height="960" fill="url(#mbg)"/><rect x="32" y="32" width="960" height="960" fill="url(#mglow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#mstreakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#mstreakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#mstreakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#mstreakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#mstreakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#mstreakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#mgust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g></svg>

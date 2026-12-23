@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640"><defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#091426"/><stop offset="0.52" stop-color="#0c1a2e"/><stop offset="1" stop-color="#090e1a"/>
+    </linearGradient>
+    <radialGradient id="sglowL" cx="0.18" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#2f8fa8" stop-opacity="0.38"/><stop offset="0.6" stop-color="#2a4f8f" stop-opacity="0.10"/><stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sglowR" cx="0.92" cy="0.7" r="0.6">
+      <stop offset="0" stop-color="#7b4bd8" stop-opacity="0.36"/><stop offset="0.6" stop-color="#4b2f8f" stop-opacity="0.08"/><stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sGust" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#56d4dd"/><stop offset="0.5" stop-color="#6fb6ff"/><stop offset="1" stop-color="#bc8cff"/>
+    </linearGradient>
+    <linearGradient id="sLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#56d4dd"/><stop offset="0.5" stop-color="#6fb6ff"/><stop offset="1" stop-color="#bc8cff"/>
+    </linearGradient></defs><rect width="1280" height="640" fill="url(#sbg)"/><rect width="1280" height="640" fill="url(#sglowL)"/><rect width="1280" height="640" fill="url(#sglowR)"/><g transform="translate(860 -70) scale(0.86)" opacity="0.17"><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#sGust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g></g><rect x="0" y="0" width="1280" height="6" fill="url(#sLine)"/><text x="84" y="86" font-family="Menlo" font-weight="700" font-size="20" fill="#56D4DD" text-anchor="start" letter-spacing="3">AUTHORIZED-USE STRESS TESTER</text><g transform="translate(76 128) scale(0.201172)"><defs>
+    <linearGradient id="scmbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="scmglow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scmgust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="scmstreakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="scmstreakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="scmclip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#scmclip)"><rect x="32" y="32" width="960" height="960" fill="url(#scmbg)"/><rect x="32" y="32" width="960" height="960" fill="url(#scmglow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#scmstreakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#scmstreakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#scmstreakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#scmstreakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#scmstreakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#scmstreakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#scmgust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g><text x="320" y="258" font-family="Avenir Next" font-weight="800" font-size="138" fill="#F0F6FC" text-anchor="start" letter-spacing="-3">squall</text><text x="326" y="308" font-family="Avenir Next" font-weight="600" font-size="31" fill="#D7E3F2" text-anchor="start" letter-spacing="0.3">Modern multi-vector DoS stress tester</text><rect x="84" y="410" width="620" height="3" rx="1.5" fill="url(#sLine)" opacity="0.85"/><text x="84" y="466" font-family="Menlo" font-weight="400" font-size="22" fill="#8B9BB0" text-anchor="start">HTTP/3 0-RTT · HTTP/2 Rapid Reset · HTTP/1.1 · raw SYN · UDP reflection</text><text x="84" y="566" font-family="Menlo" font-weight="700" font-size="30" fill="#56D4DD" text-anchor="start">github.com/giuskywalkerxyz/squall</text><text x="1196" y="566" font-family="Menlo" font-weight="400" font-size="20" fill="#6B7C92" text-anchor="end">squall 0.1.0 · MIT</text></svg>

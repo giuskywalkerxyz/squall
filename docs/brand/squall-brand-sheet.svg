@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1360" viewBox="0 0 1600 1360"><defs>
+    <linearGradient id="bsbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1322"/><stop offset="0.55" stop-color="#080e18"/><stop offset="1" stop-color="#070b12"/>
+    </linearGradient>
+    <radialGradient id="bsglow" cx="0.2" cy="0.12" r="0.6">
+      <stop offset="0" stop-color="#2f8fa8" stop-opacity="0.25"/><stop offset="0.6" stop-color="#2a4f8f" stop-opacity="0.06"/><stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bsLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#56d4dd"/><stop offset="0.5" stop-color="#6fb6ff"/><stop offset="1" stop-color="#bc8cff"/>
+    </linearGradient>
+    <linearGradient id="bsLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBFDFF"/><stop offset="1" stop-color="#E6F0F9"/>
+    </linearGradient>
+    <clipPath id="bsAvatar"><circle cx="0" cy="0" r="52"/></clipPath></defs><rect width="1600" height="1360" fill="url(#bsbg)"/><rect width="1600" height="1360" fill="url(#bsglow)"/><text x="64" y="38" font-family="Menlo" font-weight="700" font-size="14" fill="#56D4DD" text-anchor="start" letter-spacing="1.5">SQUALL  ·  VISUAL IDENTITY</text><text x="64" y="62" font-family="Avenir Next" font-weight="800" font-size="46" fill="#F0F6FC" text-anchor="start">Brand at a glance</text><text x="64" y="124" font-family="Avenir Next" font-weight="500" font-size="18" fill="#8B9BB0" text-anchor="start">A storm in a single binary — the mark, the palette and the type behind squall.</text><text x="1536" y="46" font-family="Menlo" font-weight="400" font-size="13" fill="#6B7C92" text-anchor="end">squall 0.1.0  ·  github.com/giuskywalkerxyz/squall</text><text x="1536" y="68" font-family="Avenir Next" font-weight="500" font-size="14" fill="#6B7C92" text-anchor="end">MIT  ·  built by OffSecForge</text><rect x="64" y="150" width="1472" height="1.5" fill="#223248"/><rect x="64" y="178" width="724" height="256" rx="18" fill="#0d1625" stroke="#1f2e42" stroke-width="1.5"/><text x="88" y="204" font-family="Menlo" font-weight="700" font-size="12" fill="#6B7C92" text-anchor="start" letter-spacing="1">PRIMARY LOCKUP  ·  DARK</text><g transform="translate(100 228) scale(0.146484)"><defs>
+    <linearGradient id="bsdbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="bsdglow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bsdgust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="bsdstreakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="bsdstreakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="bsdclip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#bsdclip)"><rect x="32" y="32" width="960" height="960" fill="url(#bsdbg)"/><rect x="32" y="32" width="960" height="960" fill="url(#bsdglow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#bsdstreakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#bsdstreakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#bsdstreakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#bsdstreakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#bsdstreakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#bsdstreakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#bsdgust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g><text x="278" y="330" font-family="Avenir Next" font-weight="800" font-size="94" fill="#F0F6FC" text-anchor="start" letter-spacing="-2">squall</text><text x="282" y="372" font-family="Avenir Next" font-weight="600" font-size="19" fill="#8B9BB0" text-anchor="start">Modern multi-vector DoS stress tester</text><rect x="812" y="178" width="724" height="256" rx="18" fill="#0d1625" stroke="#1f2e42" stroke-width="1.5"/><rect x="830" y="196" width="688" height="220" rx="12" fill="url(#bsLight)"/><text x="848" y="216" font-family="Menlo" font-weight="700" font-size="12" fill="#6B7C92" text-anchor="start" letter-spacing="1">PRIMARY LOCKUP  ·  LIGHT</text><g transform="translate(856 240) scale(0.146484)"><defs>
+    <linearGradient id="bslbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="bslglow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bslgust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="bslstreakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="bslstreakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="bslclip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#bslclip)"><rect x="32" y="32" width="960" height="960" fill="url(#bslbg)"/><rect x="32" y="32" width="960" height="960" fill="url(#bslglow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#bslstreakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#bslstreakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#bslstreakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#bslstreakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#bslstreakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#bslstreakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#bslgust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g><text x="1034" y="342" font-family="Avenir Next" font-weight="800" font-size="94" fill="#0B1422" text-anchor="start" letter-spacing="-2">squall</text><text x="1038" y="384" font-family="Avenir Next" font-weight="600" font-size="19" fill="#44566B" text-anchor="start">Modern multi-vector DoS stress tester</text><rect x="64" y="458" width="724" height="330" rx="18" fill="#0d1625" stroke="#1f2e42" stroke-width="1.5"/><text x="88" y="488" font-family="Menlo" font-weight="700" font-size="12.5" fill="#56D4DD" text-anchor="start" letter-spacing="1.2">THE MARK</text><text x="88" y="512" font-family="Avenir Next" font-weight="500" font-size="16.5" fill="#C9D6E6" text-anchor="start">A slanted S drawn as one wind ribbon — cyan where the gust hits,</text><text x="88" y="537" font-family="Avenir Next" font-weight="500" font-size="16.5" fill="#C9D6E6" text-anchor="start">violet at the tail — inside a deep-ink tile. Streaks enter top-left</text><text x="88" y="562" font-family="Avenir Next" font-weight="500" font-size="16.5" fill="#C9D6E6" text-anchor="start">and leave bottom-right: force in, force out.</text><g transform="translate(96 622) scale(0.128906)"><defs>
+    <linearGradient id="bsi0bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="bsi0glow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bsi0gust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="bsi0streakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="bsi0streakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="bsi0clip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#bsi0clip)"><rect x="32" y="32" width="960" height="960" fill="url(#bsi0bg)"/><rect x="32" y="32" width="960" height="960" fill="url(#bsi0glow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#bsi0streakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#bsi0streakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#bsi0streakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#bsi0streakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#bsi0streakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#bsi0streakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#bsi0gust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g><text x="162.0" y="774" font-family="Menlo" font-weight="500" font-size="11" fill="#6B7C92" text-anchor="middle">132px</text><g transform="translate(262 670) scale(0.082031)"><defs>
+    <linearGradient id="bsi1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="bsi1glow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bsi1gust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="bsi1streakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="bsi1streakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="bsi1clip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#bsi1clip)"><rect x="32" y="32" width="960" height="960" fill="url(#bsi1bg)"/><rect x="32" y="32" width="960" height="960" fill="url(#bsi1glow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#bsi1streakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#bsi1streakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#bsi1streakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#bsi1streakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#bsi1streakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#bsi1streakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#bsi1gust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g><text x="304.0" y="774" font-family="Menlo" font-weight="500" font-size="11" fill="#6B7C92" text-anchor="middle">84px</text><g transform="translate(380 702) scale(0.050781)"><defs>
+    <linearGradient id="bsi2bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="bsi2glow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bsi2gust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="bsi2streakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="bsi2streakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="bsi2clip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#bsi2clip)"><rect x="32" y="32" width="960" height="960" fill="url(#bsi2bg)"/><rect x="32" y="32" width="960" height="960" fill="url(#bsi2glow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#bsi2streakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#bsi2streakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#bsi2streakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#bsi2streakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#bsi2streakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#bsi2streakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#bsi2gust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g><text x="406.0" y="774" font-family="Menlo" font-weight="500" font-size="11" fill="#6B7C92" text-anchor="middle">52px</text><g transform="translate(466 722) scale(0.031250)"><defs>
+    <linearGradient id="bsi3bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="bsi3glow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bsi3gust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="bsi3streakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="bsi3streakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="bsi3clip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#bsi3clip)"><rect x="32" y="32" width="960" height="960" fill="url(#bsi3bg)"/><rect x="32" y="32" width="960" height="960" fill="url(#bsi3glow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#bsi3streakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#bsi3streakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#bsi3streakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#bsi3streakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#bsi3streakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#bsi3streakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#bsi3gust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g><text x="482.0" y="774" font-family="Menlo" font-weight="500" font-size="11" fill="#6B7C92" text-anchor="middle">32px</text><g transform="translate(532 732) scale(0.021484)"><defs>
+    <linearGradient id="bsi4bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="bsi4glow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bsi4gust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="bsi4streakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="bsi4streakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="bsi4clip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#bsi4clip)"><rect x="32" y="32" width="960" height="960" fill="url(#bsi4bg)"/><rect x="32" y="32" width="960" height="960" fill="url(#bsi4glow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#bsi4streakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#bsi4streakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#bsi4streakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#bsi4streakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#bsi4streakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#bsi4streakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#bsi4gust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g><text x="543.0" y="774" font-family="Menlo" font-weight="500" font-size="11" fill="#6B7C92" text-anchor="middle">22px</text><rect x="584" y="600" width="176" height="160" rx="16" fill="url(#bsLight)"/><g transform="translate(612 620) scale(0.117188)"><defs>
+    <linearGradient id="bsilbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="bsilglow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bsilgust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="bsilstreakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="bsilstreakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="bsilclip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#bsilclip)"><rect x="32" y="32" width="960" height="960" fill="url(#bsilbg)"/><rect x="32" y="32" width="960" height="960" fill="url(#bsilglow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#bsilstreakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#bsilstreakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#bsilstreakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#bsilstreakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#bsilstreakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#bsilstreakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#bsilgust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g><text x="584" y="780" font-family="Menlo" font-weight="500" font-size="11" fill="#6B7C92" text-anchor="start">on Mist</text><rect x="812" y="458" width="724" height="330" rx="18" fill="#0d1625" stroke="#1f2e42" stroke-width="1.5"/><text x="836" y="488" font-family="Menlo" font-weight="700" font-size="12.5" fill="#E3B341" text-anchor="start" letter-spacing="1.2">COLOUR</text><rect x="840" y="494" width="214" height="52" rx="10" fill="#0A101A" stroke="#2a3a50" stroke-width="1.5"/><text x="840" y="566" font-family="Avenir Next" font-weight="700" font-size="13.5" fill="#F0F6FC" text-anchor="start">Ink</text><text x="1054" y="566" font-family="Menlo" font-weight="400" font-size="12" fill="#8B9BB0" text-anchor="end">#0A101A</text><rect x="1071" y="494" width="214" height="52" rx="10" fill="#101B2E" stroke="#2a3a50" stroke-width="1.5"/><text x="1071" y="566" font-family="Avenir Next" font-weight="700" font-size="13.5" fill="#F0F6FC" text-anchor="start">Navy</text><text x="1285" y="566" font-family="Menlo" font-weight="400" font-size="12" fill="#8B9BB0" text-anchor="end">#101B2E</text><rect x="1302" y="494" width="214" height="52" rx="10" fill="#F4F8FC" stroke="none" stroke-width="1.5"/><text x="1302" y="566" font-family="Avenir Next" font-weight="700" font-size="13.5" fill="#F0F6FC" text-anchor="start">Mist</text><text x="1516" y="566" font-family="Menlo" font-weight="400" font-size="12" fill="#8B9BB0" text-anchor="end">#F4F8FC</text><rect x="840" y="578" width="214" height="52" rx="10" fill="#56D4DD" stroke="none" stroke-width="1.5"/><text x="840" y="650" font-family="Avenir Next" font-weight="700" font-size="13.5" fill="#F0F6FC" text-anchor="start">Cyan</text><text x="1054" y="650" font-family="Menlo" font-weight="400" font-size="12" fill="#8B9BB0" text-anchor="end">#56D4DD</text><rect x="1071" y="578" width="214" height="52" rx="10" fill="#6FB6FF" stroke="none" stroke-width="1.5"/><text x="1071" y="650" font-family="Avenir Next" font-weight="700" font-size="13.5" fill="#F0F6FC" text-anchor="start">Blue</text><text x="1285" y="650" font-family="Menlo" font-weight="400" font-size="12" fill="#8B9BB0" text-anchor="end">#6FB6FF</text><rect x="1302" y="578" width="214" height="52" rx="10" fill="#BC8CFF" stroke="none" stroke-width="1.5"/><text x="1302" y="650" font-family="Avenir Next" font-weight="700" font-size="13.5" fill="#F0F6FC" text-anchor="start">Violet</text><text x="1516" y="650" font-family="Menlo" font-weight="400" font-size="12" fill="#8B9BB0" text-anchor="end">#BC8CFF</text><rect x="840" y="662" width="214" height="52" rx="10" fill="#F778BA" stroke="none" stroke-width="1.5"/><text x="840" y="734" font-family="Avenir Next" font-weight="700" font-size="13.5" fill="#F0F6FC" text-anchor="start">Pink</text><text x="1054" y="734" font-family="Menlo" font-weight="400" font-size="12" fill="#8B9BB0" text-anchor="end">#F778BA</text><rect x="1071" y="662" width="214" height="52" rx="10" fill="#E3B341" stroke="none" stroke-width="1.5"/><text x="1071" y="734" font-family="Avenir Next" font-weight="700" font-size="13.5" fill="#F0F6FC" text-anchor="start">Amber</text><text x="1285" y="734" font-family="Menlo" font-weight="400" font-size="12" fill="#8B9BB0" text-anchor="end">#E3B341</text><rect x="1302" y="662" width="214" height="52" rx="10" fill="#56D364" stroke="none" stroke-width="1.5"/><text x="1302" y="734" font-family="Avenir Next" font-weight="700" font-size="13.5" fill="#F0F6FC" text-anchor="start">Mint</text><text x="1516" y="734" font-family="Menlo" font-weight="400" font-size="12" fill="#8B9BB0" text-anchor="end">#56D364</text><rect x="64" y="812" width="724" height="250" rx="18" fill="#0d1625" stroke="#1f2e42" stroke-width="1.5"/><text x="88" y="842" font-family="Menlo" font-weight="700" font-size="12.5" fill="#BC8CFF" text-anchor="start" letter-spacing="1.2">TYPOGRAPHY</text><text x="88" y="936" font-family="Avenir Next" font-weight="800" font-size="92" fill="#F0F6FC" text-anchor="start">Aa</text><text x="228" y="890" font-family="Avenir Next" font-weight="700" font-size="30" fill="#F0F6FC" text-anchor="start">Avenir Next</text><text x="228" y="918" font-family="Avenir Next" font-weight="500" font-size="15.5" fill="#8B9BB0" text-anchor="start">Heavy · Bold · Demi Bold · Medium — wordmark, headings, UI</text><text x="228" y="950" font-family="Avenir Next" font-weight="600" font-size="22" fill="#D7E3F2" text-anchor="start">squall — a sudden, violent gust of wind.</text><rect x="88" y="980" width="676" height="1" fill="#1f2e42"/><text x="88" y="1032" font-family="Menlo" font-weight="700" font-size="50" fill="#56D4DD" text-anchor="start">Aa</text><text x="200" y="1002" font-family="Menlo" font-weight="700" font-size="26" fill="#F0F6FC" text-anchor="start">Menlo</text><text x="200" y="1027" font-family="Avenir Next" font-weight="500" font-size="14.5" fill="#8B9BB0" text-anchor="start">Regular · Bold — terminal output, flags, data</text><text x="200" y="1054" font-family="Menlo" font-weight="700" font-size="15.5" fill="#56D4DD" text-anchor="start">$ squall http2 --rapid-reset</text><rect x="812" y="812" width="724" height="250" rx="18" fill="#0d1625" stroke="#1f2e42" stroke-width="1.5"/><text x="836" y="842" font-family="Menlo" font-weight="700" font-size="12.5" fill="#56D364" text-anchor="start" letter-spacing="1.2">VOICE</text><text x="840" y="872" font-family="Avenir Next" font-weight="700" font-size="27" fill="#F0F6FC" text-anchor="start">Modern multi-vector DoS stress tester</text><circle cx="846" cy="907" r="3" fill="#56D364"/><text x="860" y="912" font-family="Avenir Next" font-weight="700" font-size="16" fill="#F0F6FC">squall</text><text x="917.8" y="912" font-family="Avenir Next" font-weight="500" font-size="16" fill="#C9D6E6" text-anchor="start"> (n.) — a sudden, violent gust of wind.</text><circle cx="846" cy="938" r="3" fill="#56D364"/><text x="860" y="943" font-family="Avenir Next" font-weight="700" font-size="16" fill="#F0F6FC">Tone</text><text x="901.2" y="943" font-family="Avenir Next" font-weight="500" font-size="16" fill="#C9D6E6" text-anchor="start"> — clear, technical, confident. Say what it does and what it measured.</text><circle cx="846" cy="969" r="3" fill="#56D364"/><text x="860" y="974" font-family="Avenir Next" font-weight="700" font-size="16" fill="#F0F6FC">Clear space</text><text x="959.3" y="974" font-family="Avenir Next" font-weight="500" font-size="16" fill="#C9D6E6" text-anchor="start"> — keep one ribbon-width around the mark; never stretch or recolor it.</text><circle cx="846" cy="1000" r="3" fill="#56D364"/><text x="860" y="1005" font-family="Avenir Next" font-weight="700" font-size="16" fill="#F0F6FC">Contrast</text><text x="934.4" y="1005" font-family="Avenir Next" font-weight="500" font-size="16" fill="#C9D6E6" text-anchor="start"> — gradient mark on Ink or Mist; wordmark in white on dark, ink on light.</text><rect x="64" y="1086" width="1472" height="184" rx="18" fill="#0d1625" stroke="#1f2e42" stroke-width="1.5"/><text x="88" y="1116" font-family="Menlo" font-weight="700" font-size="12.5" fill="#56D4DD" text-anchor="start" letter-spacing="1.2">IN USE</text><g transform="translate(142 1186)"><g clip-path="url(#bsAvatar)"><g transform="translate(-56 -56) scale(0.109375)"><defs>
+    <linearGradient id="bsavbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="bsavglow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bsavgust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="bsavstreakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="bsavstreakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="bsavclip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#bsavclip)"><rect x="32" y="32" width="960" height="960" fill="url(#bsavbg)"/><rect x="32" y="32" width="960" height="960" fill="url(#bsavglow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#bsavstreakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#bsavstreakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#bsavstreakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#bsavstreakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#bsavstreakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#bsavstreakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#bsavgust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="0" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g></g></g><text x="214" y="1180" font-family="Avenir Next" font-weight="700" font-size="15" fill="#F0F6FC" text-anchor="start">Avatar / social</text><text x="214" y="1202" font-family="Menlo" font-weight="500" font-size="12.5" fill="#8B9BB0" text-anchor="start">512 px mark, circle-safe</text><rect x="420" y="1140" width="600" height="96" rx="12" fill="#070c15" stroke="#1f2e42" stroke-width="1.5"/><circle cx="444" cy="1160" r="5" fill="#ff5f56"/><circle cx="462" cy="1160" r="5" fill="#ffbd2e"/><circle cx="480" cy="1160" r="5" fill="#27c93f"/><g transform="translate(436 1174) scale(0.041016)"><defs>
+    <linearGradient id="bstbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15263f"/>
+      <stop offset="0.52" stop-color="#0d1728"/>
+      <stop offset="1" stop-color="#080d17"/>
+    </linearGradient>
+    <radialGradient id="bstglow" cx="0.5" cy="0.47" r="0.58">
+      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bstgust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8"/>
+      <stop offset="0.48" stop-color="#77b9ff"/>
+      <stop offset="1" stop-color="#c59bff"/>
+    </linearGradient>
+    <linearGradient id="bststreakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="bststreakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="bstclip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#bstclip)"><rect x="32" y="32" width="960" height="960" fill="url(#bstbg)"/><rect x="32" y="32" width="960" height="960" fill="url(#bstglow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#bststreakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#bststreakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#bststreakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#bststreakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#bststreakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#bststreakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#bstgust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g><text x="492" y="1202" font-family="Menlo" font-weight="700" font-size="16" fill="#56D4DD" text-anchor="start">$ squall http3 --target https://lab:8443 --authorized</text><text x="420" y="1262" font-family="Menlo" font-weight="500" font-size="12.5" fill="#8B9BB0" text-anchor="start">CLI / docs — mark beside monospace commands</text><rect x="1070" y="1166" width="410" height="26" rx="13" fill="url(#bsLine)"/><text x="1070" y="1218" font-family="Avenir Next" font-weight="700" font-size="15" fill="#F0F6FC" text-anchor="start">Gust gradient</text><text x="1070" y="1240" font-family="Menlo" font-weight="400" font-size="12.5" fill="#8B9BB0" text-anchor="start">#56D4DD  →  #6FB6FF  →  #BC8CFF</text><text x="1070" y="1262" font-family="Menlo" font-weight="500" font-size="12.5" fill="#8B9BB0" text-anchor="start">mark ribbon · rules · accents</text><text x="64" y="1336" font-family="Menlo" font-weight="400" font-size="12.5" fill="#6B7C92" text-anchor="start">squall visual identity  ·  docs/brand/  ·  SVG sources + PNG exports</text><text x="1536" y="1336" font-family="Menlo" font-weight="400" font-size="12.5" fill="#6B7C92" text-anchor="end">squall 0.1.0  ·  MIT  ·  built by OffSecForge</text></svg>

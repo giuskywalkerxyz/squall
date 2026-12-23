@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/squall-banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="docs/brand/squall-banner-light.png">
+    <img src="docs/brand/squall-banner-dark.png" alt="squall — Modern multi-vector DoS stress tester" width="100%">
+  </picture>
+</p>
+
 # squall
 
 **A modern, authorized-use multi-vector DoS stress tester in a single Go binary.**
@@ -307,6 +315,18 @@ internal/cli/           flag parsing, safety gate, live status, human/JSON repor
 internal/lab/           local HTTP/1.1 + HTTP/2 + HTTP/3 + UDP echo target
 internal/version/       version string
 ```
+
+---
+
+## Brand & assets
+
+The squall visual identity — the wind-ribbon **S** mark, lockups, banners, social card, palette and type —
+lives in [`docs/brand/`](docs/brand/). Start with the one-page [brand sheet](docs/brand/squall-brand-sheet.png)
+and the usage notes in [`docs/brand/README.md`](docs/brand/README.md).
+
+<p align="center">
+  <a href="docs/brand/squall-brand-sheet.png"><img src="docs/brand/squall-brand-sheet.png" alt="squall brand sheet — mark, palette, typography and voice" width="100%"></a>
+</p>
 
 ---
 
