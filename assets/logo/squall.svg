@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="squall — multi-vector DoS stress tester">
+  <title>squall — multi-vector DoS stress tester</title>
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Self-contained dark canvas: reads the same in light and dark themes. -->
+  <rect x="0" y="0" width="1280" height="360" rx="20" fill="#06090b"/>
+  <rect x="1" y="1" width="1278" height="358" rx="19" fill="none" stroke="#edf3f0" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <!-- Storm: a gust blowing off the end of the word. Restrained, brand red. -->
+  <g transform="rotate(-8 980 196)" stroke-linecap="round">
+    <line x1="742" y1="150" x2="1184" y2="150" stroke="#ff4a5f" stroke-width="14" stroke-opacity="0.92"/>
+    <line x1="852" y1="188" x2="1184" y2="188" stroke="#ff4a5f" stroke-width="14" stroke-opacity="0.58"/>
+    <line x1="706" y1="226" x2="1120" y2="226" stroke="#ff8a97" stroke-width="12" stroke-opacity="0.42"/>
+    <line x1="980" y1="262" x2="1184" y2="262" stroke="#ff4a5f" stroke-width="10" stroke-opacity="0.28"/>
+  </g>
+
+  <!-- Prompt motif (family + site signature). -->
+  <text class="mono" x="84" y="98" font-size="24" font-weight="600" fill="#3ddc84">root@giuskywalker:~#</text>
+
+  <!-- Subtle repo handle, cyan-green (ties to the family; red stays the lane). -->
+  <text class="mono" x="1196" y="98" text-anchor="end" font-size="16" font-weight="500" fill="#8ff5df" fill-opacity="0.55">github.com/giuskywalkerxyz/squall</text>
+
+  <!-- Wordmark + terminal cursor in brand red. -->
+  <text class="mono" x="80" y="252" font-size="152" font-weight="800" letter-spacing="-1" fill="#edf3f0">squall</text>
+  <rect x="640" y="150" width="30" height="104" rx="2" fill="#ff4a5f"/>
+
+  <!-- Tagline. -->
+  <text class="mono" x="82" y="302" font-size="25" font-weight="500" fill="#7b8b86">multi-vector <tspan fill="#ff4a5f">DoS</tspan> stress tester</text>
+</svg>

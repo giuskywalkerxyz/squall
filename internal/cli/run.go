@@ -186,6 +186,7 @@ func cmdRun(vector string, args []string, stdout, stderr io.Writer) int {
 
 	started := time.Now()
 	if !rf.quiet {
+		writeBanner(stderr)
 		fmt.Fprintf(stderr, "%s %s — %s → %s (workers=%d, rate=%s, duration=%s, timeout=%s)\n",
 			version.Name, version.Version, vector, rf.cfg.Target, rf.cfg.Workers,
 			rateLabel(rf.cfg.Rate), rf.cfg.Duration, rf.cfg.Timeout)

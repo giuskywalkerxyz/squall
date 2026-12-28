@@ -49,6 +49,9 @@ func cmdLab(args []string, stdout, stderr io.Writer) int {
 // runLab starts the lab with lf's settings and blocks until ctx is done.
 // It is separate from cmdLab so tests can drive it with a plain context.
 func runLab(ctx context.Context, lf *labFlags, stdout, stderr io.Writer) int {
+	if !lf.quiet {
+		writeBanner(stderr)
+	}
 	srv, err := lab.Start(ctx, lab.Config{
 		HTTP1Addr: lf.http1Addr,
 		TLSAddr:   lf.tlsAddr,
