@@ -1,34 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560"><defs>
-        <linearGradient id="lgbg" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#FBFDFF"/><stop offset="0.55" stop-color="#F1F7FC"/><stop offset="1" stop-color="#E4EFF8"/>
-        </linearGradient>
-        <radialGradient id="lgglow" cx="0.26" cy="0.46" r="0.5">
-          <stop offset="0" stop-color="#56d4dd" stop-opacity="0.20"/><stop offset="0.6" stop-color="#6fb6ff" stop-opacity="0.07"/><stop offset="1" stop-color="#f4f8fc" stop-opacity="0"/>
-        </radialGradient></defs><rect width="1600" height="560" fill="url(#lgbg)"/><rect width="1600" height="560" fill="url(#lgglow)"/><g transform="translate(220 100) scale(0.351562)"><defs>
-    <linearGradient id="lgmbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#15263f"/>
-      <stop offset="0.52" stop-color="#0d1728"/>
-      <stop offset="1" stop-color="#080d17"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560"><defs></defs><rect width="1600" height="560" fill="#edf3f0"/><g transform="translate(176 100) scale(0.351562)"><defs>
+    <linearGradient id="lkmbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121a1c"/>
+      <stop offset="0.52" stop-color="#080d0f"/>
+      <stop offset="1" stop-color="#05090b"/>
     </linearGradient>
-    <radialGradient id="lgmglow" cx="0.5" cy="0.47" r="0.58">
-      <stop offset="0" stop-color="#2f7d9c" stop-opacity="0.55"/>
-      <stop offset="0.55" stop-color="#2a4f8f" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#0a0f1a" stop-opacity="0"/>
+    <radialGradient id="lkmglow" cx="0.6" cy="0.56" r="0.62">
+      <stop offset="0" stop-color="#c9142e" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#6d0c1b" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#05090b" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="lgmgust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#5fe3e8"/>
-      <stop offset="0.48" stop-color="#77b9ff"/>
-      <stop offset="1" stop-color="#c59bff"/>
+    <linearGradient id="lkmgust" x1="270" y1="270" x2="760" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff1f3d"/>
+      <stop offset="0.5" stop-color="#ff4a5f"/>
+      <stop offset="1" stop-color="#ff9254"/>
     </linearGradient>
-    <linearGradient id="lgmstreakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#5fe3e8" stop-opacity="0.0"/>
-      <stop offset="0.35" stop-color="#5fe3e8" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#77b9ff" stop-opacity="0.35"/>
+    <linearGradient id="lkmstreakTop" x1="150" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3ddc84" stop-opacity="0.0"/>
+      <stop offset="0.35" stop-color="#3ddc84" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#8ff5df" stop-opacity="0.45"/>
     </linearGradient>
-    <linearGradient id="lgmstreakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#c59bff" stop-opacity="0.35"/>
-      <stop offset="0.65" stop-color="#c59bff" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#f778ba" stop-opacity="0.0"/>
+    <linearGradient id="lkmstreakBot" x1="700" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2de2c6" stop-opacity="0.35"/>
+      <stop offset="0.65" stop-color="#8ff5df" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#2de2c6" stop-opacity="0.0"/>
     </linearGradient>
-    <clipPath id="lgmclip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
-    </defs><g clip-path="url(#lgmclip)"><rect x="32" y="32" width="960" height="960" fill="url(#lgmbg)"/><rect x="32" y="32" width="960" height="960" fill="url(#lgmglow)"/><g stroke="#9fd8ff" stroke-opacity="0.07" stroke-width="3" fill="none"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z" fill="#9fd8ff" fill-opacity="0.05" stroke="none"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#lgmstreakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#lgmstreakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#lgmstreakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#lgmstreakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#lgmstreakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#lgmstreakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#lgmgust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="6"/></g><text x="656" y="300" font-family="Avenir Next" font-weight="800" font-size="230" fill="#0C1524" text-anchor="start" letter-spacing="-4">squall</text><text x="662" y="376" font-family="Avenir Next" font-weight="600" font-size="40" fill="#44566B" text-anchor="start" letter-spacing="0.5">Modern multi-vector DoS stress tester</text></svg>
+    <clipPath id="lkmclip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+    </defs><g clip-path="url(#lkmclip)"><rect x="32" y="32" width="960" height="960" fill="url(#lkmbg)"/><rect x="32" y="32" width="960" height="960" fill="url(#lkmglow)"/><g fill="#ff4a5f" fill-opacity="0.05"><path d="M 640 70 L 960 390 L 960 480 L 720 240 Z"/><path d="M 640 70 L 960 390 L 960 524 L 720 284 Z"/><path d="M 640 70 L 960 390 L 960 568 L 720 328 Z"/></g></g><g stroke-linecap="round" fill="none"><line x1="150" y1="238" x2="352" y2="238" stroke="url(#lkmstreakTop)" stroke-opacity="1.0" stroke-width="15"/><line x1="150" y1="272" x2="286" y2="272" stroke="url(#lkmstreakTop)" stroke-opacity="0.66" stroke-width="15"/><line x1="150" y1="306" x2="232" y2="306" stroke="url(#lkmstreakTop)" stroke-opacity="0.40" stroke-width="15"/><line x1="760" y1="776" x2="884" y2="776" stroke="url(#lkmstreakBot)" stroke-opacity="0.55" stroke-width="15"/><line x1="812" y1="810" x2="884" y2="810" stroke="url(#lkmstreakBot)" stroke-opacity="0.80" stroke-width="15"/><line x1="700" y1="844" x2="884" y2="844" stroke="url(#lkmstreakBot)" stroke-opacity="0.45" stroke-width="15"/></g><g transform="translate(100 0) skewX(-9)"><path d="M 712 344 C 650 284, 566 260, 486 270 C 366 284, 296 350, 296 432 C 296 520, 384 552, 512 564 C 642 576, 728 614, 728 694 C 728 774, 644 816, 520 816 C 428 816, 348 792, 286 740" fill="none" stroke="url(#lkmgust)" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="32" y="32" width="960" height="960" rx="224" fill="none" stroke="#24322f" stroke-width="6"/></g><text x="600" y="292" font-family="JetBrains Mono" font-weight="800" font-size="200" fill="#06090b" text-anchor="start">squall</text><text x="608" y="366" font-family="JetBrains Mono" font-weight="700" font-size="38" fill="#c9142e" text-anchor="start">Modern multi-vector DoS stress tester</text><text x="608" y="412" font-family="JetBrains Mono" font-weight="500" font-size="21" fill="#44564f" text-anchor="start">HTTP/3 QUIC · HTTP/2 Rapid Reset · HTTP/1.1 · raw SYN · UDP reflection presets</text><rect x="608" y="440" width="560" height="2" fill="#b9c9c2"/><text x="608" y="490" font-family="JetBrains Mono" font-weight="700" font-size="21" fill="#3ddc84" text-anchor="start">root@giuskywalker:~#</text><text x="872.6" y="490" font-family="JetBrains Mono" font-weight="400" font-size="21" fill="#06090b" text-anchor="start">squall --version</text></svg>

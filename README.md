@@ -1,17 +1,20 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/squall-banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="docs/brand/squall-banner-light.png">
-    <img src="docs/brand/squall-banner-dark.png" alt="squall — Modern multi-vector DoS stress tester" width="100%">
-  </picture>
+  <a href="https://github.com/giuskywalkerxyz/squall">
+    <img src="docs/brand/squall-banner.png" alt="root@giuskywalker — squall · Modern multi-vector DoS stress tester" width="100%">
+  </a>
 </p>
 
 # squall
 
 **A modern, authorized-use multi-vector DoS stress tester in a single Go binary.**
 
-[![CI](https://github.com/giuskywalkerxyz/squall/actions/workflows/ci.yml/badge.svg)](https://github.com/giuskywalkerxyz/squall/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/giuskywalkerxyz/squall/actions/workflows/ci.yml/badge.svg?branch=main&style=flat-square)](https://github.com/giuskywalkerxyz/squall/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/badge/release-v0.1.0-05090b?style=flat-square&logo=github&logoColor=ff4a5f)](https://github.com/giuskywalkerxyz/squall/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-05090b?style=flat-square&logo=opensourceinitiative&logoColor=3ddc84)](LICENSE)
+[![Go](https://img.shields.io/badge/go-1.27%2B-05090b?style=flat-square&logo=go&logoColor=8ff5df)](https://go.dev/)
+[![Website](https://img.shields.io/badge/giullianoamaral.com-05090b?style=flat-square&logo=googlechrome&logoColor=3ddc84)](https://giullianoamaral.com)
+
+<img src="docs/brand/saber.svg" alt="" width="100%">
 
 `squall` (noun: a sudden, violent gust of wind) throws today's highest-impact denial-of-service
 techniques at a target **you own or are authorized to test**, then tells you exactly what happened:
@@ -320,9 +323,12 @@ internal/version/       version string
 
 ## Brand & assets
 
-The squall visual identity — the wind-ribbon **S** mark, lockups, banners, social card, palette and type —
-lives in [`docs/brand/`](docs/brand/). Start with the one-page [brand sheet](docs/brand/squall-brand-sheet.png)
-and the usage notes in [`docs/brand/README.md`](docs/brand/README.md).
+`squall` wears the **giuskywalkerxyz** visual identity — near-black canvas, red blade, falling green
+code, teal HUD, JetBrains Mono + Inter and the `root@giuskywalker:~#` prompt. The wind-ribbon **S**
+mark, lockups, README banner, social card, palette and type live in [`docs/brand/`](docs/brand/);
+start with the one-page [brand sheet](docs/brand/squall-brand-sheet.png) and the usage notes in
+[`docs/brand/README.md`](docs/brand/README.md). Architecture diagrams are in
+[`docs/diagrams/`](docs/diagrams/).
 
 <p align="center">
   <a href="docs/brand/squall-brand-sheet.png"><img src="docs/brand/squall-brand-sheet.png" alt="squall brand sheet — mark, palette, typography and voice" width="100%"></a>
