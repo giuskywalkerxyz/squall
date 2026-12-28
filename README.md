@@ -23,7 +23,8 @@ throughput, latency percentiles, status classes, error counts and (for UDP) ampl
 It ships with its own local **lab target** so you can try every vector without touching a third
 party.
 
-```
+```console
+root@giuskywalker:~# squall http3 --target https://127.0.0.1:18443 --insecure --duration 2s
 squall 0.1.0 — http3 → https://127.0.0.1:18443
 
   duration        2.00s
@@ -323,12 +324,16 @@ internal/version/       version string
 
 ## Brand & assets
 
-`squall` wears the **giuskywalkerxyz** visual identity — near-black canvas, red blade, falling green
-code, teal HUD, JetBrains Mono + Inter and the `root@giuskywalker:~#` prompt. The wind-ribbon **S**
-mark, lockups, README banner, social card, palette and type live in [`docs/brand/`](docs/brand/);
-start with the one-page [brand sheet](docs/brand/squall-brand-sheet.png) and the usage notes in
-[`docs/brand/README.md`](docs/brand/README.md). Architecture diagrams are in
+`squall` wears the **giuskywalkerxyz** palette, type (JetBrains Mono + Inter) and `root@giuskywalker:~#`
+prompt — and its own concept, **the gust**:
+wind-blown green code, a giant wind-ribbon **S** cutting across the canvas, gust streaks in green,
+teal and red, skewed motion type and one accent per vector chip (`http3` teal · `http2` red · `http1`
+green · `mixed` magenta · `syn` orange · `udp` acid). The mark, lockups, README banner, social card,
+brand sheet and usage notes live in [`docs/brand/`](docs/brand/README.md); start with the one-page
+[brand sheet](docs/brand/squall-brand-sheet.png). Architecture diagrams are in
 [`docs/diagrams/`](docs/diagrams/).
+
+<img src="docs/brand/gust.svg" alt="" width="100%">
 
 <p align="center">
   <a href="docs/brand/squall-brand-sheet.png"><img src="docs/brand/squall-brand-sheet.png" alt="squall brand sheet — mark, palette, typography and voice" width="100%"></a>

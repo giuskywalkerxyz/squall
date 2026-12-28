@@ -1,19 +1,29 @@
-# squall — visual identity
+# squall — visual identity · **The Gust**
 
-A storm in a single binary — wearing the **giuskywalkerxyz** identity: near-black canvas, red blade,
-falling green code, teal HUD.
+A storm in a single binary, wearing the **giuskywalkerxyz** system (near-black canvas, red blade,
+green code, teal HUD, JetBrains Mono + Inter, the `root@giuskywalker:~#` prompt) with a squall-only
+concept: **the gust** — wind-blown code, a giant wind-ribbon S, skewed motion type, vector chips and
+gust streaks. No tilted HUD polygon, no scanlines, no echo rings: those belong to other tools.
 
 ![squall brand sheet](squall-brand-sheet.png)
 
-The identity is shared with [github.com/giuskywalkerxyz](https://github.com/giuskywalkerxyz) and
-[giullianoamaral.com](https://giullianoamaral.com): every OffSecForge tool uses the same canvas, palette,
-type, prompt and blade motifs, with its own mark in the same system.
+Shared tokens with [github.com/giuskywalkerxyz](https://github.com/giuskywalkerxyz) and
+[giullianoamaral.com](https://giullianoamaral.com); the composition is squall's own.
+
+## The concept — the gust
+
+| Motif | What it is |
+|---|---|
+| **Wind-ribbon S** | The mark: a slanted S drawn as one ribbon — blade-red for the force in, terminal-green streaks entering top-left and teal HUD streaks leaving bottom-right. On banners it appears tileless, large and tilted `-9°`, cutting across the right side. |
+| **Gust streaks** | Rounded ribbons in green, teal and red that sweep across the canvas and sit behind/around the ribbon. They are also squall's own rule (`gust.svg`): three stacked streaks. |
+| **Wind-blown code** | Green matrix code blown sideways (rain rotated `-18°`) — motion instead of falling columns. |
+| **Skewed motion type** | Title and wordmark are skewed `-8° / -7°` (JetBrains Mono ExtraBold) to lean into the wind. |
+| **Vector chips** | One pill per vector, each owning a palette accent: `http3` HUD teal, `http2` blade red, `http1` terminal green, `mixed` magenta, `syn` orange, `udp` acid. |
 
 ## The mark
 
-A slanted **S** drawn as a single wind ribbon — the gust — inside a near-black rounded tile. The ribbon
-is blade-red (force in); three streaks enter top-left in terminal green and leave bottom-right in teal
-HUD (force out).
+A slanted **S** drawn as a single wind ribbon inside a near-black rounded tile. Three streaks enter
+top-left in terminal green and leave bottom-right in teal HUD.
 
 | File | Use |
 |---|---|
@@ -22,9 +32,10 @@ HUD (force out).
 | `squall-favicon.ico` | 16 / 24 / 32 / 48 / 64 px favicon |
 | `squall-mark-mono-white.svg` / `.png` | one-colour mark for dark or busy backgrounds |
 | `squall-mark-mono-ink.svg` / `.png` | one-colour mark for paper / light backgrounds |
-| `saber.svg` | the red-blade section divider from the profile README |
+| `gust.svg` | squall's own divider — three gust streaks |
+| `saber.svg` | the owner's red-blade divider (profile signature, used under the README hero) |
 
-## Lockups and banners
+## Lockups, banner and cards
 
 | File | Use |
 |---|---|
@@ -32,35 +43,31 @@ HUD (force out).
 | `squall-logo-light.svg` / `.png` | lockup on paper `#edf3f0` (`1600×560`) |
 | `squall-wordmark-dark.svg` / `.png` | wordmark only, for dark backgrounds |
 | `squall-wordmark-light.svg` / `.png` | wordmark only, for paper / light backgrounds |
-| `squall-banner.svg` / `.png` | README banner (`1280×400`, profile anatomy) |
+| `squall-banner.svg` / `.png` | README banner (`1280×400`): prompt → skewed title → red subtitle → prompt → vector chips, hero ribbon on the right |
 | `squall-social-card.svg` / `.png` | social / Open Graph card (`1280×640`) |
-| `squall-brand-sheet.svg` / `.png` | one-page overview of the whole identity (`1600×1340`) |
+| `squall-brand-sheet.svg` / `.png` | one-page overview (`1600×1340`) with the vector palette |
 
-The README banner follows the profile banner's anatomy: near-black canvas with a red radial glow,
-falling green code, a diagonal red blade, glitch bars, a tilted teal HUD readout, the
-`root@giuskywalker:~#` prompt, the tool name in JetBrains Mono ExtraBold, a red subtitle and a blinking
-cursor. Like the profile, it is dark-native, so one banner serves both GitHub themes.
+The banner is dark-native (one file for both GitHub themes) and 1280×400 like the owner's profile
+banner, but its layout is squall's own: no diagonal blade, no tilted HUD panel, no scanlines.
 
 ## Colour
 
 | Token | Hex | Role |
 |---|---|---|
-| Canvas | `#05090b` | primary background (profile banner; site `--bg` is `#06090b`) |
-| Surface | `#0b1113` | raised panels, brand-sheet cards (`--bg-2` `#0e1517`) |
-| Ink | `#edf3f0` | primary text on dark |
-| Ink soft | `#f4f7f5` | headline white |
+| Canvas | `#05090b` | primary background (site `--bg` is `#06090b`) |
+| Surface | `#0b1113` | raised panels, chips, brand-sheet cards (`--bg-2` `#0e1517`) |
+| Ink | `#edf3f0` | primary text on dark (`#f4f7f5` headline white) |
 | Ink 2 / Muted | `#aab8b3` / `#7b8b86` | secondary text, captions |
 | Line | `#182220` / `#24322f` | hairlines and borders |
-| Blade | `#ff4a5f` | primary accent — red blade, subtitle, tagline |
-| Blade hot | `#ff1f3d` | blade glow, ribbon start |
-| Blade soft | `#ff6e7f` | secondary red accent |
-| Blade core | `#fff3f5` | white-hot blade centre |
-| Term | `#3ddc84` | terminal green — prompt, success, incoming gust |
-| HUD | `#8ff5df` | teal HUD — readouts, links, outgoing gust |
-| HUD 2 | `#2de2c6` | secondary teal |
-| Acid / Magenta | `#e8f24a` / `#ff2bd6` | glitch bars only |
+| Blade | `#ff4a5f` | primary accent — ribbon, subtitle, tagline, `http2` |
+| Blade hot / soft | `#ff1f3d` / `#ff6e7f` | ribbon start / secondary red |
+| Blade core | `#fff3f5` | white-hot centre |
+| Term | `#3ddc84` | terminal green — prompt, success, incoming gust, `http1` |
+| HUD | `#8ff5df` | teal HUD — links, outgoing gust, `http3` |
+| Accents | `#ff2bd6` magenta (`mixed`) · `#ff9254` orange (`syn`) · `#e8f24a` acid (`udp`) | vector-only accents from the owner palette |
 
-The signature **blade gradient** runs `#ff1f3d → #ff4a5f → #ff9254` (ribbon, rules, cursor glow).
+The signature **gust gradient** runs `#ff1f3d → #ff4a5f → #ff9254` on the ribbon, and
+`#3ddc84 → #8ff5df → #ff4a5f` on the gust streaks.
 
 ## Typography
 
@@ -79,6 +86,8 @@ them so they look the same everywhere.
 - Minimum icon size: 24 px (use `squall-mark-32.png` or larger for favicons).
 - Tagline: **Modern multi-vector DoS stress tester**; the name is always lowercase: `squall`.
 - Prompt motif: `root@giuskywalker:~#` in Term green, command in Ink soft, block cursor.
+- Squall's unique motifs (gust streaks, wind-blown code, skewed motion type, vector chips) are
+  squall-only — do not reuse them for another tool.
 
 All files are generated from the SVG sources in this directory and ship under the repository's MIT
 license. Generator sources: `Agents/…/brand/` (imports the shared identity module
