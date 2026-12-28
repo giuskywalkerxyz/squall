@@ -25,6 +25,18 @@
 
 <img src="docs/brand/gust.svg" alt="" width="100%">
 
+```text
+   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~>
+  ███████╗   ██████╗   ██╗   ██╗   █████╗   ██╗       ██╗
+  ██╔════╝  ██╔═══██╗  ██║   ██║  ██╔══██╗  ██║       ██║
+  ███████╗  ██║   ██║  ██║   ██║  ███████║  ██║       ██║
+  ╚════██║  ██║▄▄ ██║  ██║   ██║  ██╔══██║  ██║       ██║
+  ███████║  ╚██████╔╝  ╚██████╔╝  ██║  ██║  ███████╗  ███████╗
+  ╚══════╝   ╚══▀▀═╝    ╚═════╝   ╚═╝  ╚═╝  ╚══════╝  ╚══════╝
+   ~~~ GET ~~ 0-RTT ~~ RST ~~ SYN ~~ UDP×512 ~~~~~~~~~~~~~~~~~~>
+  root@giuskywalker:~# a sudden, violent gust of packets
+```
+
 `squall` (noun: a sudden, violent gust of wind) throws today's highest-impact denial-of-service
 techniques at a target **you own or are authorized to test**, then tells you exactly what happened:
 throughput, latency percentiles, status classes, error counts and (for UDP) amplification.
