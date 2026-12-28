@@ -49,6 +49,10 @@ squall 0.1.0 — http3 → https://127.0.0.1:18443
 
 *(real loopback run against `squall lab`)*
 
+<p align="center">
+  <img src="docs/demo/squall-demo.gif" alt="squall flooding its built-in lab target across HTTP/2 rapid-reset, HTTP/3, mixed and UDP vectors" width="100%">
+</p>
+
 ---
 
 ## Vectors — the newest and most impactful techniques
