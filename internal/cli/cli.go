@@ -165,6 +165,9 @@ func parseFlags(fs *flag.FlagSet, args []string, desc string, stdout, stderr io.
 func printFlags(w io.Writer, fs *flag.FlagSet) {
 	const col = 26
 	fs.VisitAll(func(f *flag.Flag) {
+		if f.Name == "q" { // hidden alias for --quiet
+			return
+		}
 		name, usage := flag.UnquoteUsage(f)
 		line := "  --" + f.Name
 		if name != "" {
@@ -212,7 +215,7 @@ COMMON RUN FLAGS
   --rate int              global cap in units per second, 0 = unlimited (default 0)
   --workers int           concurrent workers/connections (default 50 HTTP, 4 syn/udp)
   --authorized            confirm you own or are authorized to test a non-loopback target
-  --quiet                 suppress the start banner and live status line
+  --quiet, -q             suppress the start banner and live status line
   --json                  print the JSON report to stdout instead of the human table
   --json-out PATH         also write the JSON report to this file
 
@@ -240,7 +243,7 @@ LAB FLAGS (squall lab)
   --tls-addr string       TLS address; HTTP/2 + HTTP/1.1 on TCP and HTTP/3 on UDP (default "127.0.0.1:8443")
   --udp-addr string       UDP echo responder address (default "127.0.0.1:5353")
   --cert-out string       write the lab's self-signed certificate PEM to this file
-  --quiet                 suppress the listening summary
+  --quiet, -q             suppress the listening summary
 
 SAFETY
   Targets other than localhost, 127.0.0.0/8 and ::1 require --authorized.

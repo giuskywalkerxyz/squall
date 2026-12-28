@@ -30,6 +30,7 @@ func newLabFlagSet() (*flag.FlagSet, *labFlags) {
 	fs.StringVar(&lf.udpAddr, "udp-addr", lab.DefaultUDPAddr, "UDP echo responder listen `ADDRESS`")
 	fs.StringVar(&lf.certOut, "cert-out", "", "write the self-signed certificate PEM to `PATH`")
 	fs.BoolVar(&lf.quiet, "quiet", false, "suppress the listening summary")
+	fs.BoolVar(&lf.quiet, "q", false, "alias for --quiet")
 	return fs, lf
 }
 
@@ -49,6 +50,9 @@ func cmdLab(args []string, stdout, stderr io.Writer) int {
 // runLab starts the lab with lf's settings and blocks until ctx is done.
 // It is separate from cmdLab so tests can drive it with a plain context.
 func runLab(ctx context.Context, lf *labFlags, stdout, stderr io.Writer) int {
+	if !lf.quiet {
+		writeBanner(stderr)
+	}
 	srv, err := lab.Start(ctx, lab.Config{
 		HTTP1Addr: lf.http1Addr,
 		TLSAddr:   lf.tlsAddr,

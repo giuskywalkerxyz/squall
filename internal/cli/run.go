@@ -81,6 +81,7 @@ func newRunFlagSet(vector string) (*flag.FlagSet, *runFlags) {
 	fs.IntVar(&rf.cfg.Workers, "workers", defWorkers, "number of concurrent `WORKERS` (connections)")
 	fs.BoolVar(&rf.authorized, "authorized", false, "confirm you own or are authorized to test a non-loopback target")
 	fs.BoolVar(&rf.quiet, "quiet", false, "suppress the start banner and live status line")
+	fs.BoolVar(&rf.quiet, "q", false, "alias for --quiet")
 	fs.BoolVar(&rf.jsonStdout, "json", false, "print the JSON report to stdout instead of the human table")
 	fs.StringVar(&rf.jsonFile, "json-out", "", "also write the JSON report to `PATH`")
 
@@ -186,6 +187,7 @@ func cmdRun(vector string, args []string, stdout, stderr io.Writer) int {
 
 	started := time.Now()
 	if !rf.quiet {
+		writeBanner(stderr)
 		fmt.Fprintf(stderr, "%s %s — %s → %s (workers=%d, rate=%s, duration=%s, timeout=%s)\n",
 			version.Name, version.Version, vector, rf.cfg.Target, rf.cfg.Workers,
 			rateLabel(rf.cfg.Rate), rf.cfg.Duration, rf.cfg.Timeout)
