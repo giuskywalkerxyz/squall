@@ -6,25 +6,42 @@ import (
 	"testing"
 )
 
-// A non-terminal writer (pipe, file, test buffer) must get plain ASCII with no
-// ANSI escapes, so redirected output stays clean.
-func TestWriteBannerPlainToBuffer(t *testing.T) {
-	var buf bytes.Buffer
-	writeBanner(&buf)
-	out := buf.String()
-	if strings.ContainsRune(out, '\x1b') {
-		t.Errorf("banner to a non-terminal buffer contains ANSI escapes:\n%q", out)
-	}
-	for _, want := range []string{"_/ / /", "multi-vector", "stress tester"} {
-		if !strings.Contains(out, want) {
-			t.Errorf("banner missing %q:\n%s", want, out)
+func TestBannerStringHasWordmarkTaglineAndColors(t *testing.T) {
+	s := bannerString()
+	for _, row := range squallWordmark {
+		if !strings.Contains(s, row) {
+			t.Errorf("banner missing wordmark row: %q", row)
 		}
+	}
+	if !strings.Contains(s, bannerTagline) {
+		t.Error("banner missing the tagline")
+	}
+	// Storm red fade (both shades) plus the single cyan-green cursor accent.
+	if !strings.Contains(s, stormLight) || !strings.Contains(s, stormDeep) {
+		t.Error("banner missing the storm red fade")
+	}
+	if !strings.Contains(s, bannerHUD) {
+		t.Error("banner missing the cyan-green cursor accent")
+	}
+	// No dangling color: ends on a reset and a blank line.
+	if !strings.HasSuffix(s, bannerRst+"\n\n") {
+		t.Errorf("banner should end with a reset + blank line, got tail %q", s[max(0, len(s)-8):])
 	}
 }
 
-func TestColorEnabledNonTerminal(t *testing.T) {
+// A non-terminal writer (pipe, file, test buffer) gets nothing: no banner, no
+// stray ANSI escapes in redirected output.
+func TestWriteBannerSkipsNonTerminal(t *testing.T) {
 	var buf bytes.Buffer
-	if colorEnabled(&buf) {
-		t.Error("colorEnabled(*bytes.Buffer) = true, want false for a non-terminal writer")
+	writeBanner(&buf)
+	if buf.Len() != 0 {
+		t.Errorf("writeBanner wrote %q to a non-terminal writer, want nothing", buf.String())
+	}
+}
+
+func TestIsTerminalFalseForBuffer(t *testing.T) {
+	var buf bytes.Buffer
+	if isTerminal(&buf) {
+		t.Error("isTerminal(*bytes.Buffer) = true, want false")
 	}
 }

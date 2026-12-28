@@ -80,8 +80,8 @@ squall udp    --target 127.0.0.1:5353 --preset dns --rate 100 --duration 3s
 sudo squall syn --target 127.0.0.1:8443 --duration 5s            # raw sockets need root
 ```
 
-Add `--json` for a machine-readable report and `--quiet` to silence the banner and the live status
-line. If `8080`/`8443`/`5353` are busy, pass `--http1-addr` / `--tls-addr` / `--udp-addr` (or `:0`
+Add `--json` for a machine-readable report and `--quiet` (`-q`) to silence the banner and the live
+status line. If `8080`/`8443`/`5353` are busy, pass `--http1-addr` / `--tls-addr` / `--udp-addr` (or `:0`
 for an ephemeral port). Run `squall help` for the full flag reference and `squall vectors` to list
 the vectors.
 

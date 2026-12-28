@@ -30,6 +30,7 @@ func newLabFlagSet() (*flag.FlagSet, *labFlags) {
 	fs.StringVar(&lf.udpAddr, "udp-addr", lab.DefaultUDPAddr, "UDP echo responder listen `ADDRESS`")
 	fs.StringVar(&lf.certOut, "cert-out", "", "write the self-signed certificate PEM to `PATH`")
 	fs.BoolVar(&lf.quiet, "quiet", false, "suppress the listening summary")
+	fs.BoolVar(&lf.quiet, "q", false, "alias for --quiet")
 	return fs, lf
 }
 
