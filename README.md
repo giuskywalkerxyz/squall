@@ -14,7 +14,16 @@
 [![Go](https://img.shields.io/badge/go-1.27%2B-05090b?style=flat-square&logo=go&logoColor=8ff5df)](https://go.dev/)
 [![Website](https://img.shields.io/badge/giullianoamaral.com-05090b?style=flat-square&logo=googlechrome&logoColor=3ddc84)](https://giullianoamaral.com)
 
-<img src="docs/brand/saber.svg" alt="" width="100%">
+<p align="center">
+  <img src="https://img.shields.io/badge/http3-QUIC%200--RTT-05090b?style=flat-square&labelColor=05090b&color=8ff5df" alt="http3 — QUIC 0-RTT">
+  <img src="https://img.shields.io/badge/http2-rapid%20reset-05090b?style=flat-square&labelColor=05090b&color=ff4a5f" alt="http2 — rapid reset">
+  <img src="https://img.shields.io/badge/http1-keep--alive-05090b?style=flat-square&labelColor=05090b&color=3ddc84" alt="http1 — keep-alive">
+  <img src="https://img.shields.io/badge/mixed-h1%2Bh2%2Bh3-05090b?style=flat-square&labelColor=05090b&color=ff2bd6" alt="mixed — h1+h2+h3">
+  <img src="https://img.shields.io/badge/syn-raw%20flood-05090b?style=flat-square&labelColor=05090b&color=ff9254" alt="syn — raw flood">
+  <img src="https://img.shields.io/badge/udp-amplification-05090b?style=flat-square&labelColor=05090b&color=e8f24a" alt="udp — amplification">
+</p>
+
+<img src="docs/brand/gust.svg" alt="" width="100%">
 
 `squall` (noun: a sudden, violent gust of wind) throws today's highest-impact denial-of-service
 techniques at a target **you own or are authorized to test**, then tells you exactly what happened:
